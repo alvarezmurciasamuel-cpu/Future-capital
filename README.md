@@ -1,2 +1,19 @@
-# Future-capital
-Proyecto de Estrategia Financiera 'Future Capital' desarrollado para el Bachillerato Internacional (IB). Una herramienta interactiva de educación financiera
+                datasets: [{
+                    label: 'Proyección de Patrimonio',
+                    data: data,
+                    borderColor: '#00ff88',
+                    backgroundColor: 'rgba(0, 255, 136, 0.1)',
+                    fill: true,
+                    tension: 0.3,
+                    borderWidth: 3
+                }]
+            },
+            options: { responsive: true, plugins: { legend: { display: false } } }
+        });
+    }
+
+    window.onload = () => { loadQuiz(); runCalc(); };
+</script>
+
+</body>
+</html>
